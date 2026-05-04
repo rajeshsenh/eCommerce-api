@@ -1,0 +1,20 @@
+{
+  "name": "ecommerce-api",
+  "version": "1.0.0",
+  "description": "",
+  "homepage": "https://github.com/rajeshsenh/eCommerce-api#readme",
+  "bugs": {
+    "url": "https://github.com/rajeshsenh/eCommerce-api/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/rajeshsenh/eCommerce-api.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "start": "node src/index.js"
+  }
+}
